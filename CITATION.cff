@@ -5,6 +5,14 @@ type: software
 authors:
   - family-names: Yoshimuta
     given-names: Yu
+doi: 10.5281/zenodo.24643620
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24643620
+    description: "Concept DOI for all archived versions; resolves to the latest version"
+  - type: doi
+    value: 10.5281/zenodo.24643621
+    description: "Archived version v1.0.1"
 repository-code: "https://github.com/my-name-is-yu/math"
 abstract: >-
   Three independent research units with Lean proofs and exact finite

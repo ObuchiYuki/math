@@ -2,6 +2,8 @@
 
 # Math
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24643620.svg)](https://doi.org/10.5281/zenodo.24643620)
+
 Three independent research units, each with Lean proofs and exact finite certificates. Every claim carries a label that says how it was verified.
 
 AI was used to derive these results, write the proofs and implement the checkers. **The work has not undergone human peer review.** Priority over earlier work was checked against the primary literature we could read, and each unit lists what could not be checked.
@@ -69,4 +71,4 @@ Research logs written during the work are kept in each unit and are partly in Ja
 
 ## License and citation
 
-Code is under the MIT License. Documentation and data tables are licensed per unit as stated in [LICENSE](LICENSE). Third-party material keeps its own notices. To cite the repository, use [CITATION.cff](CITATION.cff) and name the archived version you verified.
+Code is under the MIT License. Documentation and data tables are licensed per unit as stated in [LICENSE](LICENSE). Third-party material keeps its own notices. To cite the repository, use [CITATION.cff](CITATION.cff) and name the archived version you verified. Every release is archived on Zenodo. The concept DOI [10.5281/zenodo.24643620](https://doi.org/10.5281/zenodo.24643620) resolves to the latest version, and each version has its own DOI, listed on the Zenodo record. Version v1.0.1 is [10.5281/zenodo.24643621](https://doi.org/10.5281/zenodo.24643621).
